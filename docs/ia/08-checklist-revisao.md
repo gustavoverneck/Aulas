@@ -39,3 +39,9 @@ Antes de dar uma aula por pronta, confira cada item.
 - [ ] Exemplo resolvido em passos (`.resolucao` com `.frag`) antes dos exercícios.
 - [ ] Figura em passos ou simulação mostrando o nível submicroscópico.
 - [ ] Alternativas erradas dos quizzes com `data-explica`, e uma pergunta de saída individual.
+
+## Visual e interatividade (regra 10 do AGENTS.md)
+
+- [ ] Todo conceito tem figura, animação em passos ou simulação; nenhum slide ficou só com texto quando um desenho ajudaria.
+- [ ] A aula usa os mecanismos interativos disponíveis: previsão da turma, perguntas com retorno, fragmentos e exemplos resolvidos em passos.
+- [ ] Figuras com rótulos legíveis no projetor, título acessível e as cores fixas do site.

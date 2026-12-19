@@ -22,6 +22,7 @@ Site de aulas de Química do ensino médio do **Prof. Luel Maximiano**, da rede 
 7. **Fatos conferidos:** fatos, números, dados de substâncias e códigos curriculares são verificados em fonte confiável e registrados em `docs/ia/fontes-<unidade>.md`. Em dúvida, escreva de forma mais geral ou deixe de fora.
 8. **Química correta:** equações balanceadas, estados físicos quando importarem, fórmulas com `\ce{}` (mhchem). Confira toda conta rodando o cálculo, com unidades e vírgula decimal (`6,02 × 10^23`).
 9. **Nomes de arquivo** em português, minúsculas, separados por hífens. Referências a `assets/` levam `?v=N` (veja `ferramentas/atualizar_versao.py`).
+10. **Sempre visual e interativa (pedido do professor):** toda aula tem ilustrações, animações e mecanismos que melhorem o aprendizado. Cada conceito ganha pelo menos uma representação visual (figura SVG com setas e rótulos, animação em passos ou simulação), e a aula usa os recursos interativos disponíveis (previsão, perguntas com retorno, fragmentos, exemplos resolvidos em passos). Slide só com texto é exceção, quando nenhum desenho ajudaria. Toda figura segue as regras de cópia, de acessibilidade e de conteúdo correto.
 
 ## Estrutura
 
