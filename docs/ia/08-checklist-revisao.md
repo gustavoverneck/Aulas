@@ -30,3 +30,12 @@ Antes de dar uma aula por pronta, confira cada item.
 - [ ] Nenhum recurso da internet.
 - [ ] Materiais gerados com `ferramentas/gerar_materiais.py` e conferidos no PDF.
 - [ ] Aula registrada com `ferramentas/registrar_topico.py`; versões `?v=` atualizadas.
+
+## Recursos essenciais da aula
+
+- [ ] Previsão da turma no começo e retomada dela (e da pergunta de abertura) no fim.
+- [ ] Slides de pausa (`.s-pausa`) com perguntas de retomada entre os períodos, e partes linkadas na capa.
+- [ ] Pelo menos um "Muita gente pensa que…" para as concepções alternativas do tópico.
+- [ ] Exemplo resolvido em passos (`.resolucao` com `.frag`) antes dos exercícios.
+- [ ] Figura em passos ou simulação mostrando o nível submicroscópico.
+- [ ] Alternativas erradas dos quizzes com `data-explica`, e uma pergunta de saída individual.
