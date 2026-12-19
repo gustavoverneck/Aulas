@@ -82,7 +82,7 @@ Uma aula não precisa caber em um único período de 50 minutos. Estime o tempo 
 | `docs/ia/03-componentes.md` | Ao escrever slides, perguntas, fórmulas e simulações |
 | `docs/ia/04-pipeline-aula.md` | Passo a passo completo de uma aula |
 | `docs/ia/05-materiais.md` | Ao fazer fichas, roteiros, gabaritos e listas |
-| `docs/ia/06-curriculo.md` | Para códigos de habilidade e ordem dos conteúdos |
+| `docs/ia/06-curriculo.md` | Para códigos de habilidade, textos, objetos de conhecimento, expectativas e ordem dos conteúdos |
 | `docs/ia/07-publicacao.md` | Antes de publicar (cache, versões, commit) |
 | `docs/ia/08-checklist-revisao.md` | Antes de dar uma tarefa por concluída |
 | `docs/ia/planejamento-por-topico.md` | Abordagem, concepções alternativas e visual de cada unidade |
