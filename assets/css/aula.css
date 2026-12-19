@@ -204,5 +204,8 @@ dialog.indice .num { display: inline-block; min-width: 2.2em; color: var(--secun
 @media (max-width: 700px) {
   .mito { grid-template-columns: 1fr; }
   .controles-lado { gap: .25rem; }
+  .controles { gap: .3rem; padding-inline: .4rem; }
+  .controles button { white-space: nowrap; padding-inline: .5rem; }
+  #count { min-width: 0; font-size: .85rem; }
   .anim svg { max-height: none; }
 }
