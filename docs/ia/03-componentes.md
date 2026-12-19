@@ -21,3 +21,7 @@ O KaTeX 0.19.1 veio da [distribuição oficial no npm](https://www.npmjs.com/pac
 | Arquivo | Ativação e controles | Modelo |
 | --- | --- | --- |
 | assets/js/sims/particulas-em-agua.js | Contêiner [data-particulas]; canvas [data-particulas-cena]; controles de amostra, quantidade e estado antes/em água. | Compara ionização de HCl, dissociação de NaOH e NaCl e dissolução molecular da sacarose. A leitura textual acompanha o canvas. |
+
+## Página inicial e dados
+
+`index.html` (com `assets/js/inicio.js`) e `planejamento.html` leem `assets/data/conteudos.js` (o planejamento) e `assets/data/publicadas.js` (o que já foi publicado: endereço, duração e materiais). Não edite `publicadas.js` à mão: use `ferramentas/registrar_topico.py`. A chave de cada aula é o título exatamente como em `conteudos.js`.

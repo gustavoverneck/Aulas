@@ -1,0 +1,32 @@
+# 08 · Checklist de revisão
+
+Antes de dar uma aula por pronta, confira cada item.
+
+## Conteúdo
+- [ ] Química correta: equações balanceadas, cargas e estados físicos conferidos, fórmulas com `\ce{}`.
+- [ ] Toda conta conferida rodando o cálculo; unidades em todas as grandezas; vírgula decimal; notação científica com ×.
+- [ ] Fatos, dados de substâncias e informações históricas verificados e registrados em `docs/ia/fontes-<unidade>.md`.
+- [ ] Códigos de habilidade da série e do trimestre certos (`06-curriculo.md`).
+- [ ] Pelo menos duas concepções alternativas enfrentadas.
+- [ ] Texto, questões e ilustrações originais.
+
+## Didática
+- [ ] Abre com a pergunta de abertura e uma previsão da turma; volta a ela no fim.
+- [ ] Liga os três níveis: observação, partículas e símbolos.
+- [ ] Duração estimada realista e explícita; temas extensos com partes ou pausas.
+- [ ] Cobre os tópicos da aula em `conteudos.js`, ou diz para onde foi o que ficou de fora.
+- [ ] Exemplo resolvido em passos curtos; pergunta conceitual com alternativas que representam erros reais; síntese para o caderno.
+- [ ] Experimentos com segurança, quantidades pequenas, descarte e alternativa sem laboratório.
+
+## Visual e acessibilidade
+- [ ] Cores semânticas de `02-identidade-visual.md`, sempre com o nome ou a fórmula junto.
+- [ ] Nenhum slide rola no projetor; nada cortado no celular.
+- [ ] Todo SVG informativo com título; canvas com nome acessível; imagens decorativas escondidas de leitores de tela.
+- [ ] Navegação por teclado funcionando; foco visível.
+- [ ] Nenhuma foto de pessoa real.
+
+## Técnico
+- [ ] `ferramentas/testar_aula.py` com "RESULTADO: tudo certo".
+- [ ] Nenhum recurso da internet.
+- [ ] Materiais gerados com `ferramentas/gerar_materiais.py` e conferidos no PDF.
+- [ ] Aula registrada com `ferramentas/registrar_topico.py`; versões `?v=` atualizadas.
